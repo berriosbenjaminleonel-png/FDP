@@ -1,0 +1,135 @@
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:#f4f6f8;
+}
+
+header{
+    background:#111;
+    color:white;
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    margin:0;
+    font-size:32px;
+}
+
+nav a{
+    color:#ff8fab;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h2{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+    color:#555;
+}
+
+.btn-principal{
+    display:inline-block;
+    margin-top:20px;
+    background:#ff8fab;
+    color:white;
+    padding:14px 30px;
+    border-radius:10px;
+    text-decoration:none;
+}
+
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.productos-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.producto-card{
+    background:white;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+    overflow:hidden;
+    text-align:center;
+    transition:.3s;
+}
+
+.producto-card:hover{
+    transform:translateY(-5px);
+}
+
+.producto-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.producto-card h3{
+    margin:15px 0 10px;
+}
+
+.producto-card p{
+    font-size:18px;
+    font-weight:bold;
+}
+
+.acciones{
+    padding:15px;
+}
+
+.acciones a{
+    display:inline-block;
+    margin:5px;
+    padding:10px 16px;
+    border-radius:8px;
+    text-decoration:none;
+    color:white;
+    background:#ff8fab;
+}
+
+.form-flowpro{
+    max-width:450px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.form-flowpro input,
+.form-flowpro button{
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ddd;
+}
+
+.form-flowpro button{
+    background:#ff8fab;
+    color:white;
+    border:none;
+}
